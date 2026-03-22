@@ -1,0 +1,7 @@
+# AI-GitHub-Daily Requirements
+# No external dependencies required for basic functionality
+# All code uses Python standard library
+
+# Optional: For development
+# pytest>=8.0
+# pytest-cov>=5.0

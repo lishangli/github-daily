@@ -1,0 +1,131 @@
+# AI-GitHub-Daily Configuration
+# Copy this file to config.yaml and customize
+
+# GitHub API Token (optional but recommended for higher rate limits)
+# Get your token at: https://github.com/settings/tokens
+github_token: "${GITHUB_TOKEN}"
+
+# Search configuration
+search:
+  # Topics to search for AI/LLM projects
+  topics:
+    - llm
+    - large-language-model
+    - gpt
+    - chatgpt
+    - claude
+    - transformer
+    - huggingface
+    - langchain
+    - openai
+    - anthropic
+    - generative-ai
+    - prompt-engineering
+    - rag
+    - retrieval-augmented-generation
+    - vector-database
+    - embedding
+    - embeddings
+    - fine-tuning
+    - finetuning
+    - lora
+    - peft
+    - multimodal
+    - vision-language
+    - diffusion
+    - ai-agent
+    - autonomous-agents
+    - text-to-image
+    - stable-diffusion
+  
+  # Keywords for search queries
+  keywords:
+    - "llm inference"
+    - "llm fine-tuning"
+    - "rag pipeline"
+    - "chatbot framework"
+    - "prompt engineering"
+    - "vector database"
+    - "embedding model"
+    - "multimodal llm"
+    - "ai agent"
+    - "llm evaluation"
+  
+  # Programming languages to include
+  languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Rust
+    - Go
+    - Java
+
+# Filtering configuration
+filter:
+  # Minimum stars based on repo age
+  min_stars:
+    new_7d: 10      # Created in last 7 days
+    new_30d: 50     # Created in last 30 days
+    new_90d: 100    # Created in last 90 days
+    older: 500      # Older repos
+  
+  # Topics to exclude
+  exclude_topics:
+    - awesome-list
+    - tutorial
+    - course
+    - book
+    - interview
+    - roadmap
+  
+  # Keywords to exclude from name/description
+  exclude_keywords:
+    - "awesome-"
+    - "awesome list"
+    - "roadmap"
+    - "interview questions"
+    - "study guide"
+    - "course notes"
+  
+  # Activity requirements
+  updated_within_days: 90
+
+# Scoring weights
+scoring:
+  popularity: 0.25
+  growth: 0.25
+  activity: 0.20
+  relevance: 0.15
+  quality: 0.15
+
+# Your research interests (for relevance scoring)
+user_interests:
+  - "large language model"
+  - "rag"
+  - "ai agent"
+  - "multimodal"
+  - "fine-tuning"
+  - "inference"
+  - "vector database"
+
+# Output configuration
+output:
+  format: markdown
+  directory: ./reports
+  
+  # Obsidian integration (optional)
+  obsidian:
+    enabled: false
+    vault_path: "${OBSIDIAN_VAULT_PATH}"
+    notes_directory: "10_Daily/AI-GitHub"
+
+# Storage configuration
+storage:
+  database: ./data/ai_github_daily.db
+  cache_directory: ./data/cache
+
+# Scheduling (for automated runs)
+schedule:
+  enabled: false
+  time: "08:00"
+  timezone: "Asia/Shanghai"
